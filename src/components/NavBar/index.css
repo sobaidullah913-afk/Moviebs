@@ -1,0 +1,48 @@
+.navbar-contain {
+  background-color: #032541;
+}
+
+.logo-contain {
+  background-image: linear-gradient(to right, #8fcea1, #03b3e3);
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+.page-logo {
+  font-family: 'Roboto';
+  font-size: 28px;
+  font-weight: 600;
+  color: #032541;
+  letter-spacing: 1px;
+  line-height: 38px;
+  padding: 0 5px;
+  margin: 0;
+}
+
+.nav-items-list {
+  list-style: none;
+}
+
+.nav-item {
+  margin-left: 25px;
+}
+
+.nav-link {
+  color: #fff;
+  font-family: 'Roboto';
+  font-size: 16px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.search-input {
+  background-color: transparent;
+  border: 1px solid #fff;
+  font-family: 'Arial, sans-serif';
+  font-style: italic;
+  font-size: 14px;
+  color: #acacac;
+  min-width: 250px;
+  font-weight: 400;
+  padding: 4px 12px 7px;
+}
